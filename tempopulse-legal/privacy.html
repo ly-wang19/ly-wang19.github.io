@@ -13,7 +13,7 @@
     </style></head>
 <body><div class="wrap"><div class="card">
 <h1>Privacy Policy — TempoPulse</h1>
-<p class="meta">Effective Date: December 15, 2026</p>
+<p class="meta">Effective Date: December 18, 2026</p>
 <p>TempoPulse runs its metronome and rehearsal tools on your device and requires no account. Practice records, setlists, instrument choices, and practice goals stay on your device.</p>
 <h2>1. On-Device Data Storage</h2>
 <p>All app records and preferences are stored locally using Apple SwiftData and UserDefaults on your device.</p>
@@ -21,8 +21,10 @@
 <p>Optional Pro plans (Annual with 3-day free trial, Monthly, or One-Time Lifetime) are processed directly by Apple via StoreKit 2. We never see your payment credentials.</p>
 
 <h2>3. Remote Paywall Configuration and Analytics</h2>
-<p>TempoPulse requests paywall wording from <strong>suishiai.com</strong> using the app version and a randomly assigned test group from 0 to 99. The group is stored on your device and shared by many installations. Remote wording applies to the English interface. Cached or built-in wording is available offline.</p>
-<p>TempoPulse sends anonymous Product Interaction events to <strong>suishiai.com</strong> to measure aggregate counts for app opens, completed onboarding, paywall views, recovery offer views, trial starts, and successful purchases. The event body contains only the app name, event name, app version, experiment, variant, and the screen or feature that opened the offer. It contains no personal information, account or device identifiers, session hashes, advertising identifiers, or country. These counts are used for analytics and are not linked to you or used for advertising or tracking. Network infrastructure uses the connection IP address to deliver requests and enforce rate limits. The app does not include it in the event body.</p>
+<p>Starting in TempoPulse 2.0.1, the app may request paywall settings from <strong>suishiai.com</strong> using a random test group from 1 to 100. The group is saved locally and shared by many installations. English paywalls can use the returned settings, with cached or built-in settings available offline.</p>
+<p>TempoPulse 2.0.1 sends anonymous Product Interaction events over HTTPS to <strong>suishiai.com</strong> to understand how the app is used. Events cover app opens (<code>app_open</code>), completed onboarding (<code>onboarding_done</code>), reaching the practice preview (<code>aha_reached</code>), paywall views (<code>paywall_view</code>), taps on the free trial button (<code>trial_tap</code>), and verified purchases (<code>purchase_ok</code>).</p>
+<p>Each event can include the app and its publisher code, app version, language and region setting, experiment variant, runtime environment, event name and step number, and a random token created anew when the app starts. The token groups events from a single app session. It is never reused across launches. The event contains no personal information, IDFA, IDFV, persistent user or device identifiers, purchase receipts or payment details. We use these events for analytics. They are unlinked to your identity and are never used for advertising or tracking. Network infrastructure uses the connection IP address to deliver requests and enforce rate limits. The app does not include it in the event body.</p>
+<p>Earlier releases that use remote paywall analytics send the app name, app version, event name, experiment, variant and entry point. Core metronome and rehearsal features work offline in all versions.</p>
 <p>Practice and trial reminders are scheduled on your device using Apple's notification service. You can manage them in iOS Settings.</p>
 <h2>4. Data Deletion</h2>
 <p>You can erase all local data anytime inside <em>Settings &gt; Delete All Local Data</em> or by deleting TempoPulse from your device.</p>
