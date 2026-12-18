@@ -13,12 +13,13 @@
     </style></head>
 <body><div class="wrap"><div class="card">
 <h1>Privacy Policy — PDFCraft</h1>
-<p class="meta">Effective Date: December 15, 2026</p>
+<p class="meta">Effective Date: December 18, 2026</p>
 <p>PDFCraft processes all PDF files 100% locally on your iPhone. No account registration is required, zero third-party ad SDKs or IDFA tracking are integrated, and your documents never leave your device.</p>
 <h2>1. On-Device Data Storage</h2>
 <p>All PDF files, thumbnails, records, and preferences are stored locally using Apple SwiftData and UserDefaults on your device. Documents are never uploaded to external servers.</p>
-<h2>2. Anonymous Aggregate Product Interaction &amp; Remote Configuration</h2>
-<p>To improve onboarding clarity and subscription experience, PDFCraft fetches non-personal remote UI configuration and sends strictly aggregate, anonymous Product Interaction event counts (such as app open, paywall view, or trial start) to our first-party server (<code>suishiai.com</code>). No user ID, device ID, session identifier, IDFA, location, IP profile, or document content is collected, linked to your identity, or used for cross-app tracking.</p>
+<h2>2. Anonymous Product Interaction and Remote Configuration</h2>
+<p>PDFCraft fetches paywall configuration from our first-party server (<code>suishiai.com</code>) using a random experiment bucket. Starting with PDFCraft 2.0.1, the app also sends anonymous product interaction events to that server for analytics. These include app open (<code>app_open</code>), onboarding completion (<code>onboarding_done</code>), reaching a PDF workflow milestone (<code>aha_reached</code>), viewing the paywall (<code>paywall_view</code>), tapping an eligible trial offer (<code>trial_tap</code>), and a successful StoreKit purchase (<code>purchase_ok</code>). Existing paywall analytics may also include plan selection, paywall context, and purchase or restore outcomes.</p>
+<p>Funnel events include the app version, app locale, experiment variant, and a random token generated each time the app starts so that events from that run can be counted together. PDFCraft does not transmit document or PDF contents, file names, signature data, OCR text, passwords, StoreKit transaction identifiers, personal information, IDFA, or IDFV in its analytics. We use these events to improve PDFCraft and do not use them for advertising or cross-app tracking. Document processing happens on your device. You decide where to save or share exported files.</p>
 <h2>3. In-App Purchases</h2>
 <p>Optional Pro plans (Annual with 3-day free trial, Monthly, or One-Time Lifetime) are processed directly by Apple via StoreKit 2. We never see your payment credentials.</p>
 
