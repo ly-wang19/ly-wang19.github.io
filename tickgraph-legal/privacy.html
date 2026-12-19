@@ -13,20 +13,20 @@
 <body>
 <main>
   <h1>TickGraph Privacy Policy</h1>
-  <p>Effective December 15, 2026</p>
+  <p>Effective December 19, 2026</p>
 
   <h2>Watch measurements and records</h2>
   <p>TickGraph uses your iPhone microphone with your permission to analyze mechanical watch sounds on the device. The app does not record or upload audio. Watch names, notes, timing results, collection preferences, and generated reports stay on the device unless you choose to share or export them. You can manage microphone and notification permissions in iOS Settings. Reminder scheduling is local.</p>
 
-  <h2>Anonymous product interaction counts</h2>
-  <p>TickGraph sends anonymous counts to <strong>suishiai.com</strong> to measure how people use onboarding and Pro plans. The events are app open, onboarding completion, paywall view, exit offer view, trial start, and successful purchase. Each event contains only the app slug, event name, app version, experiment ID, variant, and a fixed label for the screen or action that opened the paywall.</p>
-  <p>The payload includes no account identifiers, device identifiers, session identifiers, advertising identifiers, country, purchase receipts, or watch measurements. The counts are used for aggregate product analytics and are not linked to you or used for tracking. As with any HTTPS connection, the server receives network information needed to deliver the request. TickGraph does not include that information in the analytics payload.</p>
+  <h2>Optional zero-PII product interaction counts</h2>
+  <p>Unless turned off in Settings (&ldquo;Anonymous Conversion Diagnostics &rarr; Share Anonymous Funnel Steps&rdquo;), TickGraph sends strictly anonymous aggregate funnel counts to <strong>suishiai.com</strong> to measure onboarding, quick-check, and Pro plan clarity. The events are <code>app_open</code>, <code>onboarding_done</code>, <code>aha_reached</code>, <code>paywall_view</code>, <code>trial_tap</code>, and <code>purchase_ok</code>. Each event contains only the app slug, account group, app version, build environment (<code>prod</code> or QA), locale, experiment variant ID, event name, step index, and an ephemeral per-session token.</p>
+  <p>The payload includes zero account identifiers, zero device identifiers (no IDFA or IDFV), zero advertising identifiers, zero purchase receipts, and zero watch specs or audio. The counts are used strictly for aggregate product diagnostics and are never linked to you or used for tracking. You can disable these anonymous counts at any time in TickGraph Settings.</p>
 
-  <h2>Remote paywall copy</h2>
-  <p>TickGraph requests occasional paywall copy from <strong>suishiai.com</strong> using the app version and a locally stored random bucket from 0 to 99. Many installations share each bucket. The bucket is not included in product interaction events. Remote copy applies only when the app is displayed in English. The app can use cached or bundled copy if the service is unavailable.</p>
+  <h2>Remote paywall configuration &amp; access code verification</h2>
+  <p>TickGraph fetches non-personalized paywall experiment configuration from <strong>suishiai.com</strong> using an anonymous local bucket (1&ndash;100) and applies remote copy only when displayed in English, falling back to bundled translations in all other languages. If you enter a web access code or email in Settings to redeem an existing membership, TickGraph sends only the app slug and code or email to verify Pro entitlement without sending any device identifier.</p>
 
   <h2>Purchases and contact</h2>
-  <p>Apple processes payments and manages subscriptions. TickGraph checks StoreKit purchase entitlements to unlock Pro. For questions about privacy or to contact us, visit <a href="https://ly-wang19.github.io/tickgraph-legal/support.html">TickGraph Support</a>.</p>
+  <p>Apple processes in-app payments and manages subscriptions. TickGraph checks StoreKit purchase entitlements to unlock Pro. For questions about privacy or to contact us, visit <a href="https://ly-wang19.github.io/tickgraph-legal/support.html">TickGraph Support</a>.</p>
 </main>
 </body>
 </html>
