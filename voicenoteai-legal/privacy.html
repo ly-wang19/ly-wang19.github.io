@@ -3,19 +3,36 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>VoiceNote: AI Transcribe Notes — Privacy Policy</title>
+<title>VoiceNoteAI: AI Meeting Minutes — Privacy Policy</title>
 <style>
 body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.65;color:#0f172a;background:#f8fafc}
 main{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:32px;box-shadow:0 4px 16px rgba(15,23,42,.06)}
-h1{margin-top:0;font-size:1.75rem;color:#0f172a}h2{margin-top:1.5rem;font-size:1.2rem;color:#1d4ed8}
-nav a{margin-right:16px;color:#2563eb;text-decoration:none;font-weight:600}
+h1{margin-top:0;font-size:1.75rem;color:#0f172a}h2{margin-top:1.5rem;font-size:1.2rem;color:#6d28d9}
+nav a{margin-right:16px;color:#7c3aed;text-decoration:none;font-weight:600}
 footer{margin-top:2rem;font-size:.875rem;color:#64748b;border-top:1px solid #e2e8f0;padding-top:1rem}
 </style>
 </head>
 <body><main>
 <nav><a href="./index.html">Home</a><a href="./privacy.html">Privacy Policy</a><a href="./terms.html">Terms of Use</a><a href="./support.html">Support</a></nav>
-<h1>VoiceNote: AI Transcribe Notes — Privacy Policy</h1>
-<p style="color:#475569">Effective Date: December 9, 2026</p>
-<h2>1. Zero Data Collection (100% On-Device AI Processing)</h2><p><strong>VoiceNote: AI Transcribe Notes</strong> performs all scanning, image processing, audio transcription, PDF editing, and analysis 100% locally on your iOS device. We do <strong>not</strong> upload, collect, store on external servers, sell, or share any personal data, documents, photos, voice recordings, nutrition logs, or device identifiers (App Store Privacy Label: <strong>Data Not Collected</strong>).</p><h2>2. No Accounts, Ads, or Third-Party Trackers</h2><p><strong>VoiceNote: AI Transcribe Notes</strong> contains zero third-party ad networks, zero cloud analytics SDKs, and requires no user account or login.</p><h2>3. Local Sandbox Storage</h2><p>All saved projects, documents, exports, and preferences stay strictly inside your device's local storage and are deleted permanently when you uninstall the app.</p><h2>4. In-App Purchases</h2><p>Optional Pro subscriptions and Lifetime unlocks are processed securely by Apple through StoreKit 2. We never access your billing information.</p><h2>5. Contact</h2><p>Support inquiries: <a href='mailto:ly_wang19@outlook.com'>ly_wang19@outlook.com</a>.</p>
-<footer>&copy; 2026 Teng Liu. All rights reserved. Contact: <a href="mailto:ly_wang19@outlook.com">ly_wang19@outlook.com</a></footer>
+<h1>VoiceNoteAI: AI Meeting Minutes — Privacy Policy</h1>
+<p style="color:#475569">Effective Date: December 19, 2026</p>
+
+<h2>1. On-Device Microphone &amp; Speech Recognition</h2>
+<p><strong>VoiceNoteAI</strong> records audio (<code>.m4a</code>) and performs speech-to-text recognition strictly on your iOS device using Apple Speech and local audio APIs. Your raw audio recordings are stored solely in your local app sandbox and are <strong>never uploaded</strong> to our servers.</p>
+
+<h2>2. Optional Cloud AI Transcript Analysis (Zero Storage, Zero Training)</h2>
+<p>When you tap <strong>Summarize with Cloud AI</strong> or <strong>Finish &amp; Summarize</strong> on a note, only your selected transcript text (up to 24,000 characters) is transmitted over encrypted HTTPS to our Cloud AI gateway (<code>https://suishiai.com/ai/v1/text-analyze</code>) solely to return executive summaries, key decisions, action items, and study flashcards. Transcript text is <strong>not</strong> persistently stored after processing and is <strong>never used for AI model training</strong>. If you are offline or decline cloud requests, VoiceNoteAI falls back to on-device NLP summarization.</p>
+
+<h2>3. Local Sandbox Storage &amp; No Forced Accounts</h2>
+<p>VoiceNoteAI requires no user account or login and contains zero third-party ad networks. Notes, transcripts, flashcards, and <code>.m4a</code> recordings remain on your device until you delete them or uninstall the app. An anonymous random device identifier (<code>device_id</code>) is stored in your Keychain/UserDefaults solely to enforce finite Cloud AI allowances and purchased AI Credit Packs.</p>
+
+<h2>4. Anonymous Product Diagnostics (Opt-Out Available)</h2>
+<p>VoiceNoteAI includes lightweight, zero-PII <code>AppFunnelTelemetryKit</code> product-interaction counters (such as onboarding, paywall, and summary reliability counts) with no IDFA, no IDFV, no cookies, and no cross-app tracking. You may opt out at any time inside the app under <strong>Privacy &amp; Legal &rarr; Anonymous Product Diagnostics</strong>.</p>
+
+<h2>5. StoreKit 2 In-App Purchases &amp; Credit Packs</h2>
+<p>Subscriptions and non-expiring AI Credit Packs (+20 / +100) are processed securely by Apple via StoreKit 2. To verify subscription entitlements or redeem credit packs, VoiceNoteAI transmits only the Apple-signed StoreKit 2 transaction JWS to our gateway. We never receive or store your Apple Account or payment details.</p>
+
+<h2>6. Contact</h2>
+<p>Privacy questions or requests: <a href="mailto:ly_wang19@outlook.com">ly_wang19@outlook.com</a>.</p>
+<footer>&copy; 2026 FlowStack Labs / Liuyin Wang. All rights reserved. Contact: <a href="mailto:ly_wang19@outlook.com">ly_wang19@outlook.com</a></footer>
 </main></body></html>
