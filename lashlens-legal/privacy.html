@@ -15,16 +15,19 @@ footer{margin-top:2rem;font-size:.875rem;color:#6b7280;border-top:1px solid #e5e
 <body><main>
 <nav><a href="./index.html">Home</a><a href="./privacy.html">Privacy Policy</a><a href="./terms.html">Terms of Use</a><a href="./support.html">Support</a></nav>
 <h1>LashLens: Lash Map &amp; Try-On — Privacy Policy</h1>
-<p style="color:#4b5563">Effective for LashLens 2.0.1 and later</p>
-<h2>1. Photos and eye landmarks</h2>
-<p>LashLens processes camera frames and imported photos on your iPhone. The app uses Apple Vision to calculate temporary eye and pupil landmarks in memory. LashLens does not transmit photos, camera frames, facial landmarks or biometric data to its servers. Saved looks stay on your device. You choose where to save or share exported photos and salon cards.</p>
+<p style="color:#4b5563">Effective for LashLens 2.0.1 and later. Section 1 was updated for version 3.0.0.</p>
+<h2>1. Camera images and face data</h2>
+<p><strong>What the app uses.</strong> Live try-on uses the front camera. LashLens uses Apple ARKit face tracking, including the TrueDepth camera on iPhones that have one, to read the position of your head, the shape of your eyelids and how far your eyes are closed. The app also uses Apple Vision to find eye and pupil landmarks in camera frames and in photos you choose.</p>
+<p><strong>Why.</strong> This information is used only to draw lashes in the right place, suggest a style for your eye shape and create the pictures you ask for. It is not used to identify you, for advertising or for analytics.</p>
+<p><strong>Storage and retention.</strong> Face tracking data and landmarks are held in memory while the mirror or photo is open and are then discarded. They are never saved. When you save a look, a picture of your eyes with that look is stored inside the app on your iPhone, is left out of device backups, and is removed when you delete the look or the app.</p>
+<p><strong>Sharing.</strong> LashLens does not send camera images, photos, face data or landmarks to its servers or to any third party. You choose where to save or share finished pictures and salon cards.</p>
 
 <h2>2. Anonymous product-interaction analytics</h2>
-<p>Starting with version 2.0.1, LashLens sends a limited set of events over HTTPS to <strong>suishiai.com</strong> for aggregate product analytics: <code>app_open</code>, <code>onboarding_done</code>, <code>aha_reached</code>, <code>paywall_view</code>, <code>trial_tap</code> and <code>purchase_ok</code>. An event includes the app and version, app language, paywall variant, runtime environment and a random session token that changes each time the app launches. The app also requests the paywall configuration using a locally assigned experiment bucket.</p>
+<p>Starting with version 2.0.1, LashLens sends a limited set of events over HTTPS to <strong>suishiai.com</strong> for aggregate product analytics: <code>app_open</code>, <code>onboarding_done</code>, <code>aha_reached</code>, <code>paywall_view</code>, <code>trial_tap</code> and <code>purchase_ok</code>. An event includes the app and version, app language, paywall variant, runtime environment and a random session token that changes each time the app launches. The app also requests the paywall configuration using a locally assigned experiment bucket. About once a day it may also download the list of our other apps that it shows in Settings and after an export; that request carries no information about you.</p>
 <p>The analytics payload contains no names, email addresses, photos, face or eye data, receipts, payment details, advertising identifier (IDFA) or identifier for vendor (IDFV). The server receives standard connection information, including an IP address, and uses it for request rate limiting. IP addresses are not included in the stored funnel events. These events are used for product analytics without advertising tracking or linkage to a user account. Starting with version 2.1.0, you can disable anonymous funnel diagnostics at any time in <strong>Settings &rarr; Anonymous Conversion Diagnostics</strong>.</p>
 
 <h2>3. Optional permissions</h2>
-<p>Camera permission enables live try-on. The system photo picker lets you select an image, and photo library permission lets you save an export when you choose.</p>
+<p>Camera permission enables live try-on. Without it, you can still use a photo. The system photo picker lets you select an image, and photo library permission lets you save an export when you choose.</p>
 
 <h2>4. In-app purchases</h2>
 <p>Apple processes Pro subscriptions and lifetime purchases through StoreKit. LashLens does not receive your payment details.</p>
