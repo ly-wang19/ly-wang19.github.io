@@ -15,15 +15,15 @@ footer{margin-top:2rem;font-size:.875rem;color:#6b7280;border-top:1px solid #e5e
 <body><main>
 <nav><a href="./index.html">Home</a><a href="./privacy.html">Privacy Policy</a><a href="./terms.html">Terms of Use</a><a href="./support.html">Support</a></nav>
 <h1>LashLens: Lash Map &amp; Try-On — Privacy Policy</h1>
-<p style="color:#4b5563">Effective for LashLens 2.0.1 and later. Section 1 was updated for version 3.0.0.</p>
+<p style="color:#4b5563">Effective for LashLens 2.0.1 and later. Updated for version 3.0.0 (TrueDepth / ARKit face data, AI stylist, widgets &amp; event names).</p>
 <h2>1. Camera images and face data</h2>
-<p><strong>What the app uses.</strong> Live try-on uses the front camera. LashLens uses Apple ARKit face tracking, including the TrueDepth camera on iPhones that have one, to read the position of your head, the shape of your eyelids and how far your eyes are closed. The app also uses Apple Vision to find eye and pupil landmarks in camera frames and in photos you choose.</p>
+<p><strong>What the app uses.</strong> Live try-on uses the front camera. LashLens uses Apple ARKit face tracking, including the TrueDepth camera on supported iPhone and iPad devices (<code>ARFaceTrackingConfiguration</code>, <code>ARFaceAnchor.geometry</code>, and blink blend shapes <code>eyeBlinkLeft</code>/<code>eyeBlinkRight</code>), to read the position of your head, the shape of your eyelids and how far your eyes are closed. The app also uses Apple Vision to find eye and pupil landmarks in camera frames and in photos you choose.</p>
 <p><strong>Why.</strong> This information is used only to draw lashes in the right place, suggest a style for your eye shape and create the pictures you ask for. It is not used to identify you, for advertising or for analytics.</p>
-<p><strong>Storage and retention.</strong> Face tracking data and landmarks are held in memory while the mirror or photo is open and are then discarded. They are never saved. When you save a look, a picture of your eyes with that look is stored inside the app on your iPhone, is left out of device backups, and is removed when you delete the look or the app.</p>
+<p><strong>Storage and retention.</strong> Face tracking data and landmarks are held solely in volatile memory while the mirror or photo is open and are discarded automatically when tracking pauses, the face leaves view (after 4 seconds), or the mirror closes. They are never written to disk, stored in databases, or included in backups. When you explicitly tap the shutter and save a look, only a rendered eye-crop picture with that look is stored inside the app on your iPhone or iPad, is excluded from device backups, and is removed when you delete the look or the app.</p>
 <p><strong>Sharing.</strong> LashLens does not send camera images, photos, face data or landmarks to its servers or to any third party. You choose where to save or share finished pictures and salon cards.</p>
 
 <h2>2. Anonymous product-interaction analytics</h2>
-<p>Starting with version 2.0.1, LashLens sends a limited set of events over HTTPS to <strong>suishiai.com</strong> for aggregate product analytics: <code>app_open</code>, <code>onboarding_done</code>, <code>aha_reached</code>, <code>paywall_view</code>, <code>trial_tap</code> and <code>purchase_ok</code>. An event includes the app and version, app language, paywall variant, runtime environment and a random session token that changes each time the app launches. The app also requests the paywall configuration using a locally assigned experiment bucket. About once a day it may also download the list of our other apps that it shows in Settings and after an export; that request carries no information about you.</p>
+<p>Starting with version 2.0.1, LashLens sends a limited set of events over HTTPS to <strong>suishiai.com</strong> for aggregate product analytics: <code>app_open</code>, <code>onboarding_done</code>, <code>aha_reached</code>, <code>paywall_view</code>, <code>purchase_tap</code> and <code>purchase_ok</code>. An event includes the app and version, app language, paywall variant, runtime environment and a random session token that changes each time the app launches. The app also requests the paywall configuration using a locally assigned experiment bucket. About once a day it may also download the list of our other apps that it shows in Settings and after an export; that request carries no information about you.</p>
 <p>The analytics payload contains no names, email addresses, photos, face or eye data, receipts, payment details, advertising identifier (IDFA) or identifier for vendor (IDFV). The server receives standard connection information, including an IP address, and uses it for request rate limiting. IP addresses are not included in the stored funnel events. These events are used for product analytics without advertising tracking or linkage to a user account. Starting with version 2.1.0, you can disable anonymous funnel diagnostics at any time in <strong>Settings &rarr; Anonymous Conversion Diagnostics</strong>.</p>
 
 <h2>3. Optional permissions</h2>
@@ -32,7 +32,13 @@ footer{margin-top:2rem;font-size:.875rem;color:#6b7280;border-top:1px solid #e5e
 <h2>4. In-app purchases</h2>
 <p>Apple processes Pro subscriptions and lifetime purchases through StoreKit. LashLens does not receive your payment details.</p>
 
-<h2>5. Contact</h2>
+<h2>5. Optional AI Lash Stylist</h2>
+<p>Only after explicit user consent does the optional AI Lash Stylist send your styling request, preferences, general eye-shape category, language, an anonymous Keychain installation identifier (<code>device_id</code>), and optional StoreKit 2 signed entitlement proof (<code>storekit_jws</code>) over HTTPS to <strong>suishiai.com</strong> (<code>/ai/v1/vision-analyze</code> or <code>/ai/v1/text-analyze</code>). The diagram-assisted request attaches only a synthetic blank-canvas lash diagram swatch generated from a standard template—never your photo, camera frame, TrueDepth data, or face/eye landmarks. Requests are quota-checked and processed transiently via ZDR model providers. Avoid including personal information in free-text prompts. You can use the live mirror and Photo Studio offline without enabling this feature.</p>
+
+<h2>6. Widgets</h2>
+<p>When you pin a salon plan, its style specifications appear on the Lock Screen or Dynamic Island. No photos, camera frames, or face tracking data are included.</p>
+
+<h2>7. Contact</h2>
 <p>Email <a href="mailto:ly_wang19@outlook.com">ly_wang19@outlook.com</a>.</p>
 <footer>&copy; 2026 Teng Liu. All rights reserved. Contact: <a href="mailto:ly_wang19@outlook.com">ly_wang19@outlook.com</a></footer>
 </main></body></html>
